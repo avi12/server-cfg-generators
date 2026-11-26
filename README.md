@@ -9,10 +9,10 @@ Whip up a `server.cfg` for your game server, right in the browser:
 ## Development
 
 ```sh
-pnpm install
-pnpm dev
+bun install
+bun run dev
 ```
 
-`pnpm build` type-checks and bundles into `dist/`. Every push to `main` deploys to GitHub Pages.
+`bun run build` type-checks and bundles into `dist/`. Every push to `main` deploys to GitHub Pages.
 
 Made by [Avi](https://avi12.com).
